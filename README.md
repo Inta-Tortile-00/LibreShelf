@@ -4,7 +4,7 @@ An android compatible widgetry that looks friendly, and compatible with a wide a
 <img width="3169" height="1920" alt="XRecorder_Edited_20261124_01" src="https://github.com/user-attachments/assets/562fe8da-1f2f-40a9-8c83-fc1d0d5c675c" />
 <img width="1920" height="3174" alt="XRecorder_Edited_20261124_02" src="https://github.com/user-attachments/assets/5b1d0533-5419-4f1e-99e7-b821721f268c" /><br>
 
-# LibreShelf 0.2.0 — development preview
+# LibreShelf 0.1.0 — development preview
 
 A local-first floating Android bookshelf for EPUB, PDF and CBZ. GPL-3.0-only. No network permission, advertising, analytics, root or broad storage permission.
 
@@ -27,3 +27,23 @@ Not compiled or device-tested in the authoring environment (no Android SDK/Gradl
 ## 0.2.0 upgrade
 
 Install over 0.1.0 with the same signing key. Package and library preference keys are unchanged. Open Shelf appearance & mode to try the live preview, wood grain, shadow softness, seven materials and rotation settings. Apply commits changes; Cancel leaves the shelf unchanged. Previous/next arrows appear when additional pages exist. Rotation is off by default; 15/30/60/120-minute inexact alarms run when the device is awake and can be delayed by Android. Keep pins visible reserves up to capacity minus one slots; overflow pinned books rotate with other books. Page position is stored separately per widget, but visual settings are shared. No continuous animation or exact alarm permission is used. Covers remain uniformly scaled. This source update has not been built against an Android SDK in the generation environment.
+
+## v0.3.0 — Cloth & Catalogue
+
+- In Shelf appearance & mode, select global defaults or an individual widget. A widget override is a snapshot of its settings; Use defaults clears it. Each widget has its own appearance, mode, page and rotation interval. The book index, pins and reader assignments are shared.
+- Wool and linen binding textures are procedural; set Binding texture intensity above zero to enable. Original ratio preserves cover proportions inside a uniform book slot.
+- Animated bookshelf & ISBN catalogue opens a full-screen book-by-book gallery. Swipe or use arrows; Play rotates every four seconds while the gallery is visible. Tap the cover to open your reader, or use ISBN lookup. In a paginated widget, tapping the page number also opens the gallery. The home widget itself still switches pages discretely.
+- ISBN lookup validates ISBN-10/13 checksums; EPUB identifiers and CBZ ComicInfo ISBN/GTIN fields are read on import/refresh. Existing books can be refreshed or assigned an ISBN manually. PDF ISBN extraction is not implemented. Title/author lookup is available when no ISBN is known. A valid checksum does not confirm the edition exists.
+- Open Library, Google Books and WorldCat are external browser destinations. This feature does not borrow or download books, or retrieve catalogue metadata into LibreShelf. No network permission is added.
+- An 8 MiB in-memory rendered-cover cache supplements the existing persistent cover files. The source retains the app ID and library preference format; upgrade with the same signing key.
+
+Validation: XML and ZIP structural checks and isolated ISBN checksum tests. Android SDK compilation and device validation remain required.
+
+
+## 0.4.0 — Favorites & Cover Flow
+- Stars are shared library bookmarks, independent of permanent pins, and stored by document URI. Existing pins are not automatically starred.
+- Tap the star beside a book in the library or the catalogue. The Starred favorites button above Shelf appearance filters the main list.
+- Under Shelf appearance choose global defaults or an individual widget, then select All books, Favorites first, or Favorites only. This combines with the existing Hybrid/Permanent/Dynamic mode. Optional gold badges appear on favorite covers. Existing stationary-pin rotation still takes precedence over page order.
+- The catalogue shows perspective-tilted neighboring covers, supports swipes, neighboring cover taps, previous/next, automatic playback and ISBN lookup. The gallery favorites filter narrows the current shelf selection.
+- Home-screen widgets retain paginated updates rather than continuous animation.
+- Same application ID and storage keys; version code 4. No new permissions. Source-only release; Android compilation and device tests pending.
