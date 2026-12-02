@@ -1,0 +1,1 @@
+Added starred favorites, independent widget favorites filters, gold star badges and perspective Cover Flow.

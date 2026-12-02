@@ -1,0 +1,17 @@
+LibreShelf is a free and open-source bookshelf widget for Android. Organize local e-books and launch them in your preferred compatible reader.
+
+Features:
+• Index local folders and extract book covers and metadata for EPUB, PDF and CBZ.
+• Create permanent, dynamic or hybrid bookshelves.
+• Star favorite books and configure independent widgets.
+• Customize wood, glass and graphite shelves, wool and linen bindings, shadows and lighting.
+• Choose four cover sizes and traditional shelves or compact tiled layouts.
+• Rotate through large collections automatically or manually.
+• Browse books with animated perspective Cover Flow.
+• Look up ISBNs using Open Library, Google Books and WorldCat in your browser.
+
+The library is stored locally. No mandatory account is required.
+
+Licensed under GPLv3.
+
+Export favorites or the entire library as JSON, or create a searchable offline HTML catalogue with optional embedded covers. Customize cover dimensions, spacing, gloss and additional binding textures.

@@ -1,0 +1,2 @@
+import org.libreshelf.ShelfLayout
+fun main(){var n=0;for(w in 100..1200 step 20)for(h in 75..800 step 15)for(c in 2..8)for(s in listOf("Small","Medium","Large","Extra large"))for(l in listOf("Shelf","Tiles"))for(t in listOf(0,1,5,20,500)){val p=ShelfLayout.plan(w,h,c,s,l,t);check(p.cols*p.w<=w-8);check(p.rows*(p.h+p.footer)<=h-8-(if(t>p.capacity)28 else 0));check(p.capacity>0);n++};println("$n layout cases passed")}

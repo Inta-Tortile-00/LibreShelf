@@ -1,0 +1,1 @@
+Added wool and linen bindings, independent widget settings, original cover proportions, animated catalogue and ISBN lookup.

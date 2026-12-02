@@ -41,3 +41,13 @@ Validation: XML and ZIP structural checks and isolated ISBN checksum tests. Andr
 - The catalogue shows perspective-tilted neighboring covers, supports swipes, neighboring cover taps, previous/next, automatic playback and ISBN lookup. The gallery favorites filter narrows the current shelf selection.
 - Home-screen widgets retain paginated updates rather than continuous animation.
 - Same application ID and storage keys; version code 4. No new permissions. Source-only release; Android compilation and device tests pending.
+
+## 0.5.0 — Scale & Tiles
+
+Under Shelf appearance & mode choose global defaults or a particular widget. Cover size: Small (legacy width cap 80 dp), Medium (105 dp), Large (140 dp), Extra large (190 dp). Actual dimensions shrink to fit the widget. Maximum books per row limits density. Tiles removes the shelf planks and uses compact row gaps; covers retain reader click targets, stars and rotation. Tap a row gap for settings or open the app directly. Resize the widget to accommodate larger covers. Fastlane metadata is included; add your real device screenshots before submission.
+
+## 0.6.0 — Portable Catalogue
+
+Use **Export library / favorites** on the main screen. Android's document picker saves favorites JSON, full library JSON, or a standalone HTML catalogue. HTML supports offline search, favorite/pin filters, optional cached PNG covers (up to 2 MB per image), and external catalogue links. JSON schemaVersion 1 is a portable metadata export, not a restorable backup: document URIs, paths, reader settings and ebook contents are excluded. Exports may reveal reading interests; share only deliberately. HTML is UTF-8 and escapes book metadata. Large catalogues with covers may be slow to open.
+
+Custom cover width and height ratio, cover gap, gloss and additional binding styles are available in shelf appearance. Vertical gallery gestures are optional; widget paging is unchanged. Masonry, named collections and import remain future work.

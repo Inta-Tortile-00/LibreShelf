@@ -1,0 +1,1 @@
+Add four cover size presets and a shelf-free tiled layout, independently configurable for each widget. Live preview and pagination adapt to the selected size. Includes Fastlane metadata.

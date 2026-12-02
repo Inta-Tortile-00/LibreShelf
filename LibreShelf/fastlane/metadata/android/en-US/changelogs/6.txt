@@ -1,0 +1,1 @@
+Export starred favorites or the entire library as JSON, or create a searchable offline HTML catalogue with optional embedded covers. Added custom cover dimensions, cover spacing, leather, velvet and canvas binding styles, gloss and vertical gallery gestures.

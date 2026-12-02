@@ -38,7 +38,7 @@ class GalleryActivity:Activity(){
   row("‹ Previous" to {advance(-1)},"Next ›" to {advance(1)})
   row("Open book" to {open()},"ISBN lookup" to {pause();books.getOrNull(index)?.let{Isbn.dialog(this,it){reload()}}})
   play=ToggleButton(this).apply{textOn="Pause rotation";textOff="Play rotation";isChecked=false;setOnCheckedChangeListener{_,checked->playing=checked;handler.removeCallbacks(tick);if(checked)handler.postDelayed(tick,4000)}};root.addView(play)
-  var start=0f;cover.setOnTouchListener{v,e->when(e.action){MotionEvent.ACTION_DOWN->{start=e.x;true};MotionEvent.ACTION_UP->{val delta=e.x-start;if(kotlin.math.abs(delta)>dp(40))advance(if(delta<0)1 else -1)else v.performClick();true};else->true}};cover.setOnClickListener{open()};draw()
+  val vertical=style.p.getString("swipeDirection","Horizontal")=="Vertical";var start=0f;cover.setOnTouchListener{v,e->when(e.action){MotionEvent.ACTION_DOWN->{start=if(vertical)e.y else e.x;true};MotionEvent.ACTION_UP->{val delta=(if(vertical)e.y else e.x)-start;if(kotlin.math.abs(delta)>dp(40))advance(if(delta<0)1 else -1)else v.performClick();true};else->true}};cover.setOnClickListener{open()};draw()
  }
  private fun pause(){playing=false;handler.removeCallbacks(tick);if(::play.isInitialized)play.isChecked=false}
  private fun selection()=lib.visible(style).filter{!onlyFavorites||lib.isFavorite(it)}
